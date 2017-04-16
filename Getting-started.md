@@ -1,5 +1,5 @@
 ## How to install diesel cli
-First install needle dependencies
+First install needed dependencies
 ```
 sudo apt install libpq-dev
 sudo apt install libmysqlclient-dev
